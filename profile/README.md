@@ -12,6 +12,7 @@ Reach Dog is a product-data API. Send a product title and get JSON back with wha
 | Where | Repository |
 |---|---|
 | Claude, ChatGPT, Cursor, VS Code (MCP) | [reachdog-mcp](https://github.com/reachdog/reachdog-mcp) -- or add the connector https://mcp.reach.dog/mcp |
+| npm package `@reachdog/mcp` | [reachdog-npm](https://github.com/reachdog/reachdog-npm) |
 | LangChain | [langchain-reachdog](https://github.com/reachdog/langchain-reachdog) |
 | n8n | [reachdog-n8n-templates](https://github.com/reachdog/reachdog-n8n-templates) |
 | Python and JavaScript examples | [title-cluster-api-examples](https://github.com/reachdog/title-cluster-api-examples) |
